@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-23",
+  "totalChanged": 13,
+  "pages": [
+    {
+      "title": "Build with SDK",
+      "url": "https://learn.microsoft.com/en-us/graph/custom-connector-sdk-sample-overview",
+      "status": "deleted",
+      "lastUpdate": "August 6, 2025",
+      "description": "Learn how to use the Copilot connectors SDK to build your first custom connector.",
+      "about": "Copilot SDK sample overview for building a first custom Copilot connector in C# (Contoso appliance parts inventory) and how the connector works with the Microsoft Graph connector agent. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Build your first connector' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Overview",
+      "url": "https://learn.microsoft.com/en-us/graph/connecting-external-content-connectors-api-overview",
+      "status": "deleted",
+      "lastUpdate": "August 6, 2025",
+      "description": "Use the Copilot connectors API to build custom connectors that bring external data into Microsoft Graph to enhance Microsoft 365 intelligent experiences.",
+      "about": "Overview of the Copilot connectors REST API: creating external connections, registering schema, ingesting external items and syncing external groups. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Connectors API' section of the TOC",
+        "Whole Connectors API subsection (Overview, Manage connections, Manage schema, Manage items, Use external groups) removed this week"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Manage connections",
+      "url": "https://learn.microsoft.com/en-us/graph/connecting-external-content-manage-connections",
+      "status": "deleted",
+      "lastUpdate": "November 8, 2025",
+      "description": "Learn how to use Microsoft Graph to create and manage connections. Includes a table of connection states and the operations available in each state.",
+      "about": "Microsoft Graph guide to creating, updating and deleting connections, including a table of connection states and available operations. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Connectors API' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Manage schema",
+      "url": "https://learn.microsoft.com/en-us/graph/connecting-external-content-manage-schema",
+      "status": "deleted",
+      "lastUpdate": "August 6, 2025",
+      "description": "Before adding items into a connection, you must register the schema. Describes example schema, property attributes, semantic labels, and schema update capabilities.",
+      "about": "Microsoft Graph guide to registering and updating a connection schema, with property attributes and semantic labels. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Connectors API' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Manage items",
+      "url": "https://learn.microsoft.com/en-us/graph/connecting-external-content-manage-items",
+      "status": "deleted",
+      "lastUpdate": "August 6, 2025",
+      "description": "Learn how to use Microsoft Graph to manage external items added by your application to the Microsoft Search service.",
+      "about": "Microsoft Graph guide to creating, updating and deleting external items in a connection. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Connectors API' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Use external groups",
+      "url": "https://learn.microsoft.com/en-us/graph/connecting-external-content-external-groups",
+      "status": "deleted",
+      "lastUpdate": "August 6, 2025",
+      "description": "Learn how to use external groups to manage permissions to view external items in a Microsoft Graph connection and connect to data sources outside Microsoft Entra groups.",
+      "about": "Microsoft Graph guide to using external groups to manage permissions on items from data sources outside Microsoft Entra groups. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Add knowledge with Copilot connectors > Connectors API' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Validation guidelines",
+      "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/deploy-and-publish/appsource/prepare/review-copilot-validation-guidelines",
+      "status": "deleted",
+      "lastUpdate": "July 10, 2026",
+      "description": "Learn how to increase the chances of your message extension as an agent for Microsoft 365 Copilot to pass the Teams Store submission process.",
+      "about": "Store validation guidelines for ISVs publishing agents for Microsoft 365 Copilot. Removed from the Copilot extensibility TOC; the page itself was reworked into 'Agent Store Validation Guidelines'.",
+      "changes": [
+        "Page removed from the 'Publish and manage agents' section of the TOC",
+        "Page retitled 'Validation guidelines for agents' → 'Agent Store Validation Guidelines' and now also covers Copilot Cowork Plugins"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "License terms",
+      "url": "https://learn.microsoft.com/en-us/legal/m365-copilot-agent-eval-tool/license-terms",
+      "status": "deleted",
+      "lastUpdate": "January 9, 2026",
+      "description": "Read the preview Terms of Use for the M365 Copilot Agent Eval Tool.",
+      "about": "Preview license terms for the Microsoft 365 Copilot Agent Evaluations tool. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Evaluate agents > Use the Agent Evaluations CLI (preview)' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Overview",
+      "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/toolkit/overview-agents-toolkit",
+      "status": "deleted",
+      "lastUpdate": "January 29, 2026",
+      "description": "Microsoft 365 Agents Toolkit is a suite of tools for building enterprise-ready agents that work across Microsoft 365 Copilot, Teams, web, and other third-party messaging channels.",
+      "about": "Overview of Microsoft 365 Agents Toolkit, a set of tools for building agents for Microsoft 365 Copilot, Teams, web and other channels. Removed from the Copilot extensibility TOC.",
+      "changes": [
+        "Page removed from the 'Use Agents Toolkit' section of the TOC"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Microsoft 365 Copilot extensibility",
+      "url": "https://learn.microsoft.com/en-us/copilot/",
+      "status": "updated",
+      "lastUpdate": "November 17, 2026",
+      "description": "Technical documentation and resources for Microsoft Copilot, including Copilot Chat and agents. Learn how to plan, deploy, secure, and manage Copilot.",
+      "about": "Landing page for Microsoft Copilot documentation. It was rebuilt as the 'Microsoft Copilot Hub' with admin guidance to plan, implement, adopt and manage Copilot, grouped by Copilot capabilities and admin tasks.",
+      "changes": [
+        "Page renamed: 'Microsoft Copilot documentation for IT Pros' → 'Microsoft Copilot Hub'",
+        "New sections added: Get started with Copilot, Explore Copilot capabilities (Chat, Cowork, Code, Autopilot), Get help and learn to use Copilot, Find documentation for your task, Explore connected capabilities",
+        "New links to usage-based billing, Plugin Builder ('Build your first plugin'), Copilot Managed Runtime (preview), Work IQ, Plugins hub and Copilot SDK",
+        "Removed sections: Extending Microsoft Copilot, Keep exploring, and the Anthropic as a subprocessor link"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Plugins",
+      "url": "https://learn.microsoft.com/en-us/plugins/overview",
+      "status": "new",
+      "lastUpdate": "November 16, 2026",
+      "description": "Learn what a Microsoft 365 Copilot plugin includes and how to take it from an idea to use.",
+      "about": "Learn what a Microsoft 365 Copilot plugin includes and how to take it from an idea to use. Key topics include: What can a plugin include? (skills, tools, Copilot connectors, MCP servers, agents), Copilot Plugin Catalog.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: What can a plugin include?"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Environment routing",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
+      "status": "new",
+      "lastUpdate": "November 13, 2026",
+      "description": "Environment routing is on by default for Copilot Managed Runtime. Learn what this means for your tenant and makers, and how it works with existing routing rules.",
+      "about": "Environment routing is on by default for Copilot Managed Runtime. Learn what this means for your tenant and makers, and how it works with existing routing rules. Key topics include: Environment routing rules, Frequently asked questions.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Environment routing rules, Frequently asked questions"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Personal environments overview",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/personal-environments-overview",
+      "status": "new",
+      "lastUpdate": "November 18, 2026",
+      "description": "Learn how personal environments give each maker a governed space to build apps, agents, and flows, and how admins manage them with environment routing and environment groups.",
+      "about": "Learn how personal environments give each maker a governed space to build apps, agents, and flows, and how admins manage them with environment routing and environment groups. Key topics include: Benefits for makers and admins, How personal environments work.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Benefits for makers and admins, How personal environments work"
+      ],
+      "category": "SharePoint Administration"
+    }
+  ]
+}
