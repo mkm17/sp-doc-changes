@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "totalChanged": 1,
+  "pages": [
+    {
+      "title": "Overview of MCP Server for Enterprise",
+      "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview",
+      "status": "updated",
+      "lastUpdate": "November 25, 2026",
+      "description": "Microsoft MCP Server for IT Admins lets AI agents read and manage Microsoft Entra data, and read Microsoft Intune data, with natural language through the Model Context Protocol.",
+      "about": "Explains how Microsoft MCP Server for IT Admins (formerly MCP Server for Enterprise) translates natural language requests from AI agents into Microsoft Graph API calls. Covers the agent workflow, available tools, write confirmation through MCP elicitation, and how admins control and monitor access.",
+      "changes": [
+        "Rebranding: 'Microsoft MCP Server for Enterprise (preview)' → 'Microsoft MCP Server for IT Admins'; no longer marked as preview",
+        "New endpoint https://mcp.svc.cloud.microsoft/admin; the /enterprise endpoint is deprecated and keeps working for a few months, with a link to migration steps",
+        "Server now can manage (not only read) Microsoft Entra data and read Microsoft Intune data",
+        "New write tools added: microsoft_graph_post, microsoft_graph_put, microsoft_graph_patch, microsoft_graph_delete and request_access (access packages, PIM role activation, permission grants)",
+        "New sections: write confirmation via MCP elicitation, tool selection, request headers, and national cloud availability table"
+      ],
+      "category": "Copilot Readiness"
+    }
+  ]
+}
