@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-14",
+  "totalChanged": 20,
+  "pages": [
+    {
+      "title": "Manage Tools Gateway",
+      "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-tools-gateway",
+      "status": "updated",
+      "lastUpdate": "December 11, 2026",
+      "description": "Explore Tools Gateway integrations for Azure AI Gateway, LiteLLM, and Databricks Unity Gateway to discover and govern MCP servers in Agent 365.",
+      "about": "Overview of Tools Gateway integrations in Microsoft Agent 365: connecting a supported gateway (Azure AI Gateway, LiteLLM Gateway, Databricks Unity Gateway) to discover MCP servers and govern them alongside other tools in the Microsoft 365 admin center.",
+      "changes": [
+        "Section renamed: 'Manage Tools Gateway' → 'Tools Gateway overview'; page title now 'Tools Gateway integrations in Microsoft Agent 365'",
+        "Step-by-step connection procedure, preview notice and prerequisites removed; replaced by a 'Gateway integrations' table linking per-gateway guides",
+        "New gateway supported: Databricks Unity Gateway (synchronizes agents and MCP servers through the same connection)",
+        "New section 'Benefits of gateway connections'; block/allow governance now points to the common 'Block or allow an MCP server' procedure",
+        "Frequently asked questions section removed; new 'Related content' links to MCP server activity insights and the GitHub Enterprise tool catalog"
+      ],
+      "category": "SharePoint Agents"
+    },
+    {
+      "title": "Roles and responsibilities",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/roles-responsibilities",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn which Microsoft Entra roles can manage or view apps in Microsoft Copilot Managed Runtime, how they map to Power Platform role-based access control, and which roles manage licensing and Copilot Credits.",
+      "about": "Learn which Microsoft Entra roles can manage or view apps in Microsoft Copilot Managed Runtime, how they map to Power Platform role-based access control, and which roles manage licensing and Copilot Credits. Key topics include: What is Copilot Managed Runtime?, Microsoft 365 admin center roles, Power Platform admin center roles, Read-only roles (AI administrator, AI reader, Global reader).",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: What is Copilot Managed Runtime?, Microsoft 365 admin center roles, Power Platform admin center roles, Read-only roles (AI administrator, AI reader, Global reader)"
+      ],
+      "category": "Security & Access"
+    },
+    {
+      "title": "Manage licensing and Copilot Credits",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/licensing-credits",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn about managing licensing and Copilot Credits for apps on Copilot Managed Runtime, including how they are billed, setting up spending policies, and reviewing usage.",
+      "about": "Learn about managing licensing and Copilot Credits for apps on Copilot Managed Runtime, including how they are billed, setting up spending policies, and reviewing usage. Key topics include: Key steps for admins, Turn on usage-based billing, Add cohort policies for heavier use, Establish an access and credit request process, Estimate runtime costs, Licensing at a glance.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Key steps for admins, Turn on usage-based billing, Add cohort policies for heavier use, Establish an access and credit request process, Estimate runtime costs, Licensing at a glance"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Copilot Managed Runtime licensing FAQ",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/licensing-faq",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Get answers to common questions about licensing and billing for building and running apps with Microsoft Copilot Managed Runtime, including Copilot Credits and Power Apps Premium.",
+      "about": "Get answers to common questions about licensing and billing for building and running apps with Microsoft Copilot Managed Runtime, including Copilot Credits and Power Apps Premium. Key topics include: Licensing at a glance, General, Building apps.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Licensing at a glance, General, Building apps"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Review and customize default settings",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/governance",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn about the default settings for Microsoft Copilot Managed Runtime, where to review them, how to customize them, and how they work with existing Power Platform governance.",
+      "about": "Learn about the default settings for Microsoft Copilot Managed Runtime, where to review them, how to customize them, and how they work with existing Power Platform governance. Key topics include: Copilot Managed Runtime default governance settings, Required roles, Where to find it, Review the default settings.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Copilot Managed Runtime default governance settings, Required roles, Where to find it, Review the default settings"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Manage security and compliance",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/security-compliance",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn how to manage security and compliance for apps in Copilot Managed Runtime.",
+      "about": "Learn how to manage security and compliance for apps in Copilot Managed Runtime. Key topics include: Overview, Security overview, GitHub integration security and supply-chain controls, Prerequisites, Where to configure Copilot Managed Runtime, Sharing controls.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Overview, Security overview, GitHub integration security and supply-chain controls, Prerequisites, Where to configure Copilot Managed Runtime, Sharing controls"
+      ],
+      "category": "Security & Access"
+    },
+    {
+      "title": "Manage Copilot Managed Runtime for Lovable",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/configure-lovable",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Configure Microsoft Entra consent, app creation, external artifact deployment, environments, and network access so makers can publish Lovable apps to Microsoft Copilot Managed Runtime.",
+      "about": "Configure Microsoft Entra consent, app creation, external artifact deployment, environments, and network access so makers can publish Lovable apps to Microsoft Copilot Managed Runtime. Key topics include: How the integration works, Prerequisites, Grant tenant-wide admin consent to an application, Roles and responsibilities.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: How the integration works, Prerequisites, Grant tenant-wide admin consent to an application, Roles and responsibilities"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "View and oversee apps across your tenant",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/inventory",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn how the All apps page in the Microsoft 365 admin center gives admins a centralized view to discover, monitor, and govern apps in Copilot Managed Runtime.",
+      "about": "Learn how the All apps page in the Microsoft 365 admin center gives admins a centralized view to discover, monitor, and govern apps in Copilot Managed Runtime. Key topics include: All apps, Where to find it, What's included.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: All apps, Where to find it, What's included"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Monitor operational health overview",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/visibility-monitoring",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn how to monitor the operational health of apps created in your solution.",
+      "about": "Learn how to monitor the operational health of apps created in your solution. Key topics include: Monitor use cases, Architecture, View an app's health metrics, Available metrics for apps in Copilot Managed Runtime.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Monitor use cases, Architecture, View an app's health metrics, Available metrics for apps in Copilot Managed Runtime"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Create alerts for your apps (preview)",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/alerts",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "App alerts help admins catch slow launches, usage spikes, and degraded health in Copilot Managed Runtime apps. Learn how to set up and manage alert rules.",
+      "about": "App alerts help admins catch slow launches, usage spikes, and degraded health in Copilot Managed Runtime apps. Learn how to set up and manage alert rules. Key topics include: When to use alerts, Prerequisites, Alert creation options.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: When to use alerts, Prerequisites, Alert creation options"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Export Monitor metrics with the Power Platform API (preview)",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/monitor-export-metrics",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Export Monitor metrics for Copilot Managed Runtime apps by using a simple REST call. Keep historical records, share insights, and combine data with other sources.",
+      "about": "Export Monitor metrics for Copilot Managed Runtime apps by using a simple REST call. Keep historical records, share insights, and combine data with other sources. Key topics include: Why export Monitor metrics?, Prerequisites.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Why export Monitor metrics?, Prerequisites"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Manage the lifecycle of personal environments",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/personal-environments-lifecycle-copilot-managed-runtime",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn what happens to Copilot Managed Runtime apps when their owner leaves, and how to hand over the apps, their data, and their personal environment.",
+      "about": "Learn what happens to Copilot Managed Runtime apps when their owner leaves, and how to hand over the apps, their data, and their personal environment. Key topics include: Lifecycle and operations for personal environments, Lifecycle at a glance, Inactivity cleanup.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Lifecycle and operations for personal environments, Lifecycle at a glance, Inactivity cleanup"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Reassign app owners",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/reassign-app-owners",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn how administrators can reassign app ownership, add another owner, or remove an owner by using the Copilot Managed Runtime CLI.",
+      "about": "Learn how administrators can reassign app ownership, add another owner, or remove an owner by using the Copilot Managed Runtime CLI. Key topics include: What changes when you update app owners, Prerequisites, Find the app ID.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: What changes when you update app owners, Prerequisites, Find the app ID"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/overview",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn how Copilot Managed Runtime hosts and governs your organization's internal apps, the core terms to know, and the three principles behind its governance. Written for Microsoft 365 admins who are new to Power Platform.",
+      "about": "Learn how Copilot Managed Runtime hosts and governs your organization's internal apps, the core terms to know, and the three principles behind its governance. Written for Microsoft 365 admins who are new to Power Platform. Key topics include: Copilot Managed Runtime at a glance, Core terms to know.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Copilot Managed Runtime at a glance, Core terms to know"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "What's in place on Day 0",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/day-zero",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn what governance Copilot Managed Runtime sets up automatically before the first app exists, how it interacts with existing Power Platform routing, and what to watch for. For Microsoft 365 admins.",
+      "about": "Learn what governance Copilot Managed Runtime sets up automatically before the first app exists, how it interacts with existing Power Platform routing, and what to watch for. For Microsoft 365 admins. Key topics include: How default governance is set up, Day-0 defaults at a glance.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: How default governance is set up, Day-0 defaults at a glance"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Before you start",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/before-start",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Learn which admin roles can manage Copilot Managed Runtime, how to apply least privilege, who should own each governance decision, and which admin center to use for each task.",
+      "about": "Learn which admin roles can manage Copilot Managed Runtime, how to apply least privilege, who should own each governance decision, and which admin center to use for each task. Key topics include: Admin roles and access.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Admin roles and access"
+      ],
+      "category": "Security & Access"
+    },
+    {
+      "title": "Review and adjust the defaults",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/review-defaults",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Review the Copilot Managed Runtime governance defaults, learn when to change them, and find where to manage each one. For Microsoft 365 admins.",
+      "about": "Review the Copilot Managed Runtime governance defaults, learn when to change them, and find where to manage each one. For Microsoft 365 admins. Key topics include: Where to start, Safe by default, Govern at scale, Balance control and productivity.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Where to start, Safe by default, Govern at scale, Balance control and productivity"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Your first 90 days",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/first-ninety-days",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Use the day-1 checklist, a 30/60/90-day rollout plan, and a weekly, monthly, and quarterly rhythm to govern Copilot Managed Runtime if you're a Microsoft 365 admin who's new to Power Platform.",
+      "about": "Use the day-1 checklist, a 30/60/90-day rollout plan, and a weekly, monthly, and quarterly rhythm to govern Copilot Managed Runtime if you're a Microsoft 365 admin who's new to Power Platform. Key topics include: Day-1 checklist, Tenant settings, Environment routing for Copilot Managed Runtime.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Day-1 checklist, Tenant settings, Environment routing for Copilot Managed Runtime"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "Reference",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/guidance/admin-playbook/reference",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Find where common Copilot Managed Runtime admin tasks are documented, look up glossary terms, and read answers to frequently asked questions in this reference for Microsoft 365 admins.",
+      "about": "Find where common Copilot Managed Runtime admin tasks are documented, look up glossary terms, and read answers to frequently asked questions in this reference for Microsoft 365 admins. Key topics include: Common tasks and where they're documented, Glossary.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Common tasks and where they're documented, Glossary"
+      ],
+      "category": "Copilot Readiness"
+    },
+    {
+      "title": "FAQ about Microsoft Copilot Managed Runtime",
+      "url": "https://learn.microsoft.com/en-us/copilot/managed-runtime/admin/apps/faq-about-apps",
+      "status": "new",
+      "lastUpdate": "December 5, 2026",
+      "description": "Get answers to common administrator questions about Microsoft Copilot Managed Runtime, including environments, routing, app building controls, governance, monitoring, and sharing.",
+      "about": "Get answers to common administrator questions about Microsoft Copilot Managed Runtime, including environments, routing, app building controls, governance, monitoring, and sharing. Key topics include: Environments, Routing, App building controls, Governance, Monitoring, Sharing.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Environments, Routing, App building controls, Governance, Monitoring, Sharing"
+      ],
+      "category": "Copilot Readiness"
+    }
+  ]
+}
