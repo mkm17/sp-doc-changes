@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-21",
+  "totalChanged": 4,
+  "pages": [
+    {
+      "title": "Local agents",
+      "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local",
+      "status": "updated",
+      "lastUpdate": "December 19, 2026",
+      "description": "Learn how to discover, monitor, and govern local AI agents that run on devices in your organization by using Agent 365 in the Microsoft 365 admin center.",
+      "about": "Explains local agents in the Microsoft 365 admin center – known AI agents running on users' devices (coding agents, desktop assistants, VS Code extensions) that Microsoft Defender for Endpoint discovers and Agent 365 adds to the Agent registry, where admins can block them, restrict network access, or enable runtime protection.",
+      "changes": [
+        "Preview label removed: heading now 'Local agents in Microsoft 365 admin center' (Frontier preview and public preview notices dropped)",
+        "Local agents redefined as known agents shown in the Agent registry; new 'What are local agents?' section distinguishes them from shadow AI",
+        "Prerequisites expanded: Defender for Endpoint Plan 2 with onboarded devices, Intune for blocking, Microsoft 365 E7 or Agent 365 for risk levels, Global Secure Access for network data and restrictions",
+        "New section added: 'Needed services' table mapping discovery, blocking, network restriction and runtime protection to Defender, Intune and Global Secure Access",
+        "Supported agents table rebuilt with Publisher, Block and 'Restrict network access (preview)' columns, listing 60+ agents such as Claude Desktop, ChatGPT Desktop, Cline CLI and CoCo CLI"
+      ],
+      "category": "AI in SharePoint"
+    },
+    {
+      "title": "Shadow AI",
+      "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-shadow-ai",
+      "status": "updated",
+      "lastUpdate": "December 19, 2026",
+      "description": "Learn how Agent 365 discovers unknown agents in your organization through network signals, and how to investigate them in the Microsoft 365 admin center.",
+      "about": "Describes the Shadow AI page in the Microsoft 365 admin center, which surfaces agentic activity that isn't yet understood well enough to govern – homegrown agents, repackaged runtimes, scripts and unidentified executables – so admins can see where they run and investigate them.",
+      "changes": [
+        "Preview label removed: heading now 'Shadow AI in Microsoft 365 admin center' (Frontier preview and public preview notices dropped)",
+        "Shadow AI redefined as a discovery and governance state rather than an agent type; known agents like Claude Desktop, ChatGPT Desktop and OpenClaw now belong to local agents",
+        "Licensing changed: Microsoft 365 E3 to view agents (previously E5), plus Defender for Endpoint Plan 2; E7 or Agent 365 required to view risk levels",
+        "New section added: 'Needed services' table for discovery, blocking, network restriction and runtime protection",
+        "'Supported agents' table now lists Publisher, Block and 'Restrict network access (preview)' per agent"
+      ],
+      "category": "Security & Access"
+    },
+    {
+      "title": "Agent map",
+      "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-map",
+      "status": "new",
+      "lastUpdate": "December 15, 2026",
+      "description": "Learn how to use Agent Map to visualize, manage, and take action on agents in your Microsoft 365 tenant.",
+      "about": "Learn how to use Agent Map to visualize, manage, and take action on agents in your Microsoft 365 tenant. Key topics include: View Agent Map, Agent Map clusters, Agent Map summary, Agent map filtering and search.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: View Agent Map, Agent Map clusters, Agent Map summary, Agent map filtering and search"
+      ],
+      "category": "SharePoint Agents"
+    },
+    {
+      "title": "Manage the FedRAMP compliance setting for Power Platform integrations",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/federal-compliance-setting",
+      "status": "new",
+      "lastUpdate": "December 10, 2026",
+      "description": "Learn how tenant administrators review and manage the FedRAMP High boundary setting for applicable Power Platform and Dynamics 365 integrations in Commercial Cloud.",
+      "about": "Learn how tenant administrators review and manage the FedRAMP High boundary setting for applicable Power Platform and Dynamics 365 integrations in Commercial Cloud. Key topics include: Setting and cloud scope, Before you begin, Review and confirm the setting, How participating services apply the setting, Frequently asked questions.",
+      "changes": [
+        "New page added to documentation",
+        "Covers sections: Setting and cloud scope, Before you begin, Review and confirm the setting, How participating services apply the setting, Frequently asked questions"
+      ],
+      "category": "Security & Access"
+    }
+  ]
+}
